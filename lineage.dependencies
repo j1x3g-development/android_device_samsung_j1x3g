@@ -1,11 +1,11 @@
 [
   {
-    "repository": "djeman/android_vendor_samsung_common",
+    "repository": "j1x3g-development/android_vendor_samsung_common",
     "target_path": "vendor/samsung/common",
     "revision": "cm-14.1"
   },
   {
-    "repository": "djeman/android_vendor_sprd",
+    "repository": "j1x3g-development/android_vendor_sprd",
     "target_path": "vendor/sprd",
     "revision": "cm-14.1"
   },

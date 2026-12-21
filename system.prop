@@ -6,8 +6,6 @@ ro.lcd_min_brightness=0
 ro.lcd_brightness=162
 persist.sys.usb.config=mtp,adb
 
-ro.nfc.sec_hal=true
-
 ro.product_ship=true
 ro.chipname=SC9830I
 ro.build.official.release=false

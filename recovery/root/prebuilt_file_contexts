@@ -66,7 +66,6 @@
 /dev/mpuirq		u:object_r:gps_device:s0
 /dev/mtd(/.*)?		u:object_r:mtd_device:s0
 /dev/mtp_usb		u:object_r:mtp_device:s0
-/dev/pn544		u:object_r:nfc_device:s0
 /dev/ppp		u:object_r:ppp_device:s0
 /dev/ptmx		u:object_r:ptmx_device:s0
 /dev/pvrsrvkm		u:object_r:gpu_device:s0
@@ -241,7 +240,6 @@
 #############################
 # sysfs files
 #
-/sys/devices/platform/nfc-power/nfc_power -- u:object_r:sysfs_nfc_power_writable:s0
 /sys/devices/system/cpu(/.*)?    u:object_r:sysfs_devices_system_cpu:s0
 /sys/power/wake_lock -- u:object_r:sysfs_wake_lock:s0
 /sys/power/wake_unlock -- u:object_r:sysfs_wake_lock:s0
@@ -268,7 +266,6 @@
 # SEC removed : /dev/usf1                                       u:object_r:usf_device:s0
 /dev/msm_dsps                                   u:object_r:sensors_device:s0
 /dev/msm_thermal_query                          u:object_r:thermal_device:s0
-/dev/nfc-nci                                    u:object_r:nfc_device:s0
 #SEC use qseecom_device, not tee_device. neverallow Google CTS-android-5.0.2_r1 : 
 /dev/qseecom                                    u:object_r:qseecom_device:s0
 /dev/seemplog                                   u:object_r:seemplog_device:s0
@@ -511,7 +508,6 @@
 /data/camera(/.*)?                                                  u:object_r:camera_socket:s0
 /data/system/sensors(/.*)?                                          u:object_r:sensors_data_file:s0
 # SEC removed : /data/time/*                                                        u:object_r:time_data_file:s0
-/data/nfc(/.*)?                                                     u:object_r:nfc_data_file:s0
 /data/system/perfd(/.*)?                                            u:object_r:mpctl_data_file:s0
 /data/misc/perfd(/.*)?                                              u:object_r:mpctl_socket:s0
 # SEC added: typealias display_config
@@ -574,7 +570,6 @@
 /data/data/.drm(/.*)?	u:object_r:drm_playready_file:s0
 #/data/data/.drm/.playready(/.*)?	u:object_r:drm_playready_file:s0
 #/data/data/.drm/.playready/aeskey.dat	u:object_r:drm_data_file:s0
-/data/nfc/(/.*)?		u:object_r:nfc_data_file:s0
 ############################# 
 # efs file
 #
@@ -632,7 +627,6 @@
 /dev/alps_io	u:object_r:input_device:s0
 /dev/android_ssusbcon(/.*)?		u:object_r:usb_device:s0
 /dev/batch_io	u:object_r:io_device:s0
-/dev/bcm2079x	u:object_r:nfc_device:s0
 /dev/block/mmcblk0p[0-9]*    u:object_r:emmcblk_device:s0
 /dev/block/mmcblk[0-9]*	   u:object_r:emmcblk_device:s0
 /dev/block/mmcblk1p.*   u:object_r:emmcblk_device:s0
@@ -661,9 +655,6 @@
 /dev/pipes(/.*)?    u:object_r:system_fifo:s0
 /dev/p3		u:object_r:sem_device:s0
 /dev/p61		u:object_r:sem_device:s0
-/dev/pn547		u:object_r:nfc_device:s0
-/dev/sec-nfc		u:object_r:nfc_device:s0
-/dev/sec-nfc-fn		u:object_r:nfc_device:s0
 /dev/shtc1_sensor	u:object_r:sensor_device:s0
 /dev/socket/bluetooth	u:object_r:bluetooth_socket:s0
 /dev/socket/charon		u:object_r:charon_socket:s0
@@ -1067,7 +1058,6 @@
 # DATA file of sec_common
 #
 /data/app-lib(/.*)? 	u:object_r:app_library_file:s0
-/data/bcmnfc(/.*)?	u:object_r:nfc_data_file:s0
 /data/data/.*		u:object_r:app_data_file:s0
 #/data/data/.drm(/.*)?	u:object_r:drm_data_file:s0
 #/data/data/com.android.providers.downloads/cache u:object_r:download_file:s0

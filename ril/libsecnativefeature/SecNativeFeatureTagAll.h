@@ -7,7 +7,6 @@
 /*
 #include "SecNativeFeatureTagGMS.h"
 #include "SecNativeFeatureTagMediaProvider.h"
-#include "SecNativeFeatureTagNFC.h"
 #include "SecNativeFeatureTagStreaming.h"
 #include "SecNativeFeatureTagWiFi.h"
 #include "SecNativeFeatureTagBT.h"

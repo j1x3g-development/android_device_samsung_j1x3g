@@ -211,10 +211,6 @@ on post-fs-data
     restorecon /data/log
     restorecon /data/anr
 
-    # NFC: create data/nfc for nv storage
-    mkdir /data/nfc 770 nfc nfc
-    mkdir /data/nfc/param 770 nfc nfc
-
     # MTP device permission
     chmod 0660 /dev/mtp_usb
     chown system mtp /dev/mtp_usb

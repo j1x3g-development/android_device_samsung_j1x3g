@@ -63,7 +63,6 @@ etc/firmware/sc2331_fw.bin
 
 # hw
 #lib/hw/camera.sc8830.so
-#lib/hw/nfc_nci.sc8830.so
 #lib/hw/power.sc8830.so
 lib/hw/sensors.sc8830.so
 #lib/hw/gps.default.so
@@ -233,7 +232,6 @@ lib/libengmode.so
 #vendor/lib/mediadrm/libwvdrmengine.so
 
 # vendor
-vendor/firmware/libpn548ad_fw.so
 vendor/firmware/vbc_eq
 vendor/media/LMspeed_508.emd
 vendor/media/PFFprec_600.emd

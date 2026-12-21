@@ -313,7 +313,3 @@ TARGET_KERNEL_CONFIG := j3xnlte_defconfig
 # Init
 TARGET_INIT_VENDOR_LIB := libinit_j3xnlte
 TARGET_RECOVERY_DEVICE_MODULES := libinit_j3xnlte
-
-# NFC
-BOARD_NFC_CHIPSET := pn548
-TARGET_USES_NQ_NFC := true

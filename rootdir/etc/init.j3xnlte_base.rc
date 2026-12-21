@@ -112,10 +112,6 @@ on boot
 # Meta Event
     chown system radio /sys/class/sensors/sensor_dev/flush
 
-# Permission for NXP NFC
-    chmod 0660 /dev/pn547
-    chown nfc nfc /dev/pn547
-
 on fs
 
 # for efs

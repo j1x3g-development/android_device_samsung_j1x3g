@@ -35,15 +35,8 @@
 /dev/block/platform/sdio_emmc/by-name/prodnv       /productinfo ext4            default              recoveryonly
 /dev/block/platform/sdio_emmc/by-name/KERNEL       /boot        emmc            default              recoveryonly
 /dev/block/platform/sdio_emmc/by-name/RECOVERY     /recovery    emmc            default              recoveryonly
-/dev/block/platform/sdio_emmc/by-name/l_modem      /l_modem     emmc            default              recoveryonly
-/dev/block/platform/sdio_emmc/by-name/l_ldsp       /l_ldsp      emmc            default              recoveryonly
-/dev/block/platform/sdio_emmc/by-name/l_gdsp       /l_gdsp      emmc            default              recoveryonly
-/dev/block/platform/sdio_emmc/by-name/PERSDATA     /persdata    ext4            default              recoveryonly
-/dev/block/platform/sdio_emmc/by-name/pm_sys       /pmsys	    emmc	        default            	 recoveryonly 
-/dev/block/platform/sdio_emmc/by-name/l_warm       /l_warm      emmc            default              recoveryonly 
-/dev/block/platform/sdio_emmc/by-name/l_fixnv2     /nvitem      emmc            default              recoveryonly 
-
-
-
-
-
+/dev/block/platform/sdio_emmc/by-name/MODEM        /modem       emmc            default              recoveryonly
+/dev/block/platform/sdio_emmc/by-name/MODEM2       /modem2      emmc            default              recoveryonly
+/dev/block/platform/sdio_emmc/by-name/PERSISTENT   /persistent  emmc            default              recoveryonly
+/dev/block/platform/sdio_emmc/by-name/persdata     /persdata    ext4            default              recoveryonly
+/dev/block/platform/sdio_emmc/by-name/PARAM        /param       emmc            default              recoveryonly

@@ -268,6 +268,3 @@ TARGET_RECOVERY_FSTAB := $(PLATFORM_PATH)/recovery/recovery.fstab
 
 # kernel
 TARGET_KERNEL_CONFIG := lineage_j1x3g_defconfig
-
-# Init
-TARGET_INIT_VENDOR_LIB := libinit_j1x3g

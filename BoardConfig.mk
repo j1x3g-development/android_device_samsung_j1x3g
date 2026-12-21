@@ -29,7 +29,7 @@ TARGET_ARCH_VARIANT := armv7-a-neon
 TARGET_CPU_VARIANT := cortex-a7
 TARGET_CPU_SMP := true
 ARCH_ARM_HAVE_TLS_REGISTER := true
-WITH_SU := true
+WITH_SU := false
 
 # Remove "system.new.dat" format.System files are now in "system" folder of the ROM Package.(Easy for development purpose)
 BLOCK_BASED_OTA := false

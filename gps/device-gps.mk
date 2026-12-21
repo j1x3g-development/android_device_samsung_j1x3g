@@ -7,4 +7,3 @@ PRODUCT_COPY_FILES += \
 	$(LOCAL_PATH)/gps.xml:system/etc/gps.xml \
 	$(LOCAL_PATH)/libwrappergps.so:system/lib/libwrappergps.so \
 	$(LOCAL_PATH)/gps.cer:system/bin/gps.cer
-

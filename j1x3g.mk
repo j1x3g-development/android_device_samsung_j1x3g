@@ -25,9 +25,6 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/languages_full.mk)
 # The gps config appropriate for this device
 $(call inherit-product, device/common/gps/gps_eu_supl.mk)
 
-# Overlays
-PRODUCT_PACKAGE_OVERLAYS += $(LOCAL_PATH)/overlay
-
 # Sprd proprietaries drm libomx
 $(call inherit-product, vendor/sprd/proprietaries/proprietaries-scx35l.mk)
 
@@ -36,6 +33,9 @@ $(call inherit-product, $(LOCAL_PATH)/init/init_rc.mk)
 
 # gps
 $(call inherit-product, $(LOCAL_PATH)/gps/device-gps.mk)
+
+# Overlays
+PRODUCT_PACKAGE_OVERLAYS += $(LOCAL_PATH)/overlay
 
 # Permissions
 PRODUCT_COPY_FILES += \
@@ -101,7 +101,7 @@ PRODUCT_AAPT_PREF_CONFIG := hdpi
 
 # Set default USB interface
 PRODUCT_DEFAULT_PROPERTY_OVERRIDES += \
-persist.sys.usb.config=mtp,adb
+    persist.sys.usb.config=mtp,adb
 
 # TinyAlsa utils
 PRODUCT_PACKAGES += \

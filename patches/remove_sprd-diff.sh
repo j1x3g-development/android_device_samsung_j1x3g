@@ -24,4 +24,3 @@ do
 done
 
 echo -e "\e[32m-- All mods removed --\e[39m\n"
-

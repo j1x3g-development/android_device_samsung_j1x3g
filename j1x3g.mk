@@ -343,7 +343,13 @@ ADDITIONAL_DEFAULT_PROPERTIES += \
 PRODUCT_TAGS += dalvik.gc.type-precise
 
 # Dalvik heap config
-$(call inherit-product, frameworks/native/build/phone-hdpi-1024-dalvik-heap.mk)
+PRODUCT_PROPERTY_OVERRIDES += \
+    dalvik.vm.heapstartsize=5m \
+    dalvik.vm.heapgrowthlimit=96m \
+    dalvik.vm.heapsize=128m \
+    dalvik.vm.heaptargetutilization=0.75 \
+    dalvik.vm.heapminfree=1m \
+    dalvik.vm.heapmaxfree=8m
 
 # Prebuilt kernel
 ifeq ($(TARGET_PREBUILT_KERNEL),)

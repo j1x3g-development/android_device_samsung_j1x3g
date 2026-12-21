@@ -1,10 +1,5 @@
 [
   {
-    "repository": "djeman/android_kernel_samsung_sharkls",
-    "target_path": "kernel/samsung/sharkls",
-    "revision": "cm-14.1"
-  },
-  {
     "repository": "djeman/android_vendor_samsung_common",
     "target_path": "vendor/samsung/common",
     "revision": "cm-14.1"

@@ -25,6 +25,6 @@
 
 LOCAL_PATH := $(call my-dir)
 
-ifneq ($(filter j3xnlte j3xlte,$(TARGET_DEVICE)),)
+ifeq ($(TARGET_DEVICE),j1x3g)
 include $(call all-makefiles-under,$(LOCAL_PATH))
 endif

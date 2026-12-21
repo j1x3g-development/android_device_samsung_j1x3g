@@ -15,10 +15,10 @@
 # limitations under the License.
 #
 
-LOCAL_PATH := device/samsung/j3xnlte
+LOCAL_PATH := device/samsung/j1x3g
 
 # Get non-open-source specific aspects
-$(call inherit-product-if-exists, vendor/samsung/j3xnlte/j3xnlte-vendor.mk)
+$(call inherit-product-if-exists, vendor/samsung/j1x3g/j1x3g-vendor.mk)
 
 $(call inherit-product, $(SRC_TARGET_DIR)/product/languages_full.mk)
 
@@ -96,8 +96,8 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/keylayout/Synaptics_HID_TouchPad.idc:system/usr/idc/Synaptics_HID_TouchPad.idc
 
 # Device uses high-density artwork where available
-PRODUCT_AAPT_CONFIG := normal hdpi xhdpi
-PRODUCT_AAPT_PREF_CONFIG := xhdpi
+PRODUCT_AAPT_CONFIG := normal hdpi
+PRODUCT_AAPT_PREF_CONFIG := hdpi
 
 # Set default USB interface
 PRODUCT_DEFAULT_PROPERTY_OVERRIDES += \
@@ -176,8 +176,8 @@ PRODUCT_PACKAGES += \
     init.board.rc \
     init.recovery.board.rc \
     init.cali.rc \
-    init.j3xnlte.rc \
-    init.j3xnlte_base.rc \
+    init.j1x3g.rc \
+    init.j1x3g_base.rc \
     init.sc8830.rc \
     init.sc8830.usb.rc \
     init.sc8830_ss.rc \
@@ -343,7 +343,7 @@ ADDITIONAL_DEFAULT_PROPERTIES += \
 PRODUCT_TAGS += dalvik.gc.type-precise
 
 # Dalvik heap config
-$(call inherit-product, frameworks/native/build/phone-xhdpi-1024-dalvik-heap.mk)
+$(call inherit-product, frameworks/native/build/phone-hdpi-1024-dalvik-heap.mk)
 
 # Prebuilt kernel
 ifeq ($(TARGET_PREBUILT_KERNEL),)

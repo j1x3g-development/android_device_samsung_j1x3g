@@ -26,6 +26,7 @@
  */
 
 #include <stdlib.h>
+#include <string.h>
 
 #include "vendor_init.h"
 #include "property_service.h"
@@ -65,12 +66,11 @@ void vendor_load_properties()
     std::string revision = property_get("ro.revision");
     if (revision.empty())
         property_set("ro.revision", "0");
-    
+
+    /* SM-J120H is dual-SIM (dsds) */
     char* simslot_count_path = (char *)"/proc/simslot_count";
-    // Create a two byte array, so we can use it as a string
     char simslot_count[2] = "\0";
-    
-    // Open the file as read-only
+
     FILE* file = fopen(simslot_count_path, "r");
     if (file != NULL) {
         simslot_count[0] = fgetc(file);
@@ -85,41 +85,13 @@ void vendor_load_properties()
     }
 
     std::string bootloader = property_get("ro.bootloader");
-    if (strstr(bootloader.c_str(), "J320FN") == NULL) {
-        property_override("ro.product.device", "j3xlte");
-        if (strstr(bootloader.c_str(), "J320F")) {
-            /* SM-J320F */
-            property_override("ro.product.model", "SM-J320F");
-            property_override("ro.product.name", "j3xltejt");
-            property_override("ro.build.description", 
-                "j3xltejt-user 5.1.1 LMY47V J320FXXU0AQL2 release-keys");
-            property_override("ro.build.fingerprint", 
-                "samsung/j3xltejt/j3xlte:5.1.1/LMY47V/J320FXXU0AQL2:user/release-keys");
-            property_override("ro.bootimage.build.fingerprint", 
-                "samsung/j3xltejt/j3xlte:5.1.1/LMY47V/J320FXXU0AQL2:user/release-keys");
-        } else if (strstr(bootloader.c_str(), "J320G")) {
-            /* SM-J320G */
-            property_override("ro.product.model", "SM-J320G");
-            property_override("ro.product.name", "j3xltedx");
-            property_override("ro.build.description", 
-                "j3xltedx-user 5.1.1 LMY47V J320GXXS0AQL1 release-keys");
-            property_override("ro.build.fingerprint", 
-                "samsung/j3xltedx/j3xlte:5.1.1/LMY47V/J320GXXS0AQL1:user/release-keys");
-            property_override("ro.bootimage.build.fingerprint", 
-                "samsung/j3xltedx/j3xlte:5.1.1/LMY47V/J320GXXS0AQL1:user/release-keys");
-        } else {
-            /* SM-J320M */
-            property_override("ro.product.model", "SM-J320M");
-            property_override("ro.product.name", "j3xlteub");
-            property_override("ro.build.description", 
-                "j3xlteub-user 5.1.1 LMY47V J320MVJU0ARH1 release-keys");
-            property_override("ro.build.fingerprint", 
-                "samsung/j3xlteub/j3xlte:5.1.1/LMY47V/J320MVJU0ARH1:user/release-keys");
-            property_override("ro.bootimage.build.fingerprint", 
-                "samsung/j3xlteub/j3xlte:5.1.1/LMY47V/J320MVJU0ARH1:user/release-keys");
-        }
-    }
 
     std::string device = property_get("ro.product.device");
     INFO("Found bootloader id %s setting build properties for %s device\n", bootloader.c_str(), device.c_str());
+
+    property_override("ro.product.model", "SM-J120H");
+
+    property_override("ro.build.description", "j1x3gxx-user 5.1.1 LMY47V J120HXXS0AQK1 release-keys");
+    property_override("ro.build.fingerprint", "samsung/j1x3gxx/j1x3g:5.1.1/LMY47V/J120HXXS0AQK1:user/release-keys");
+    property_override("ro.bootimage.build.fingerprint", "samsung/j1x3gxx/j1x3g:5.1.1/LMY47V/J120HXXS0AQK1:user/release-keys");
 }

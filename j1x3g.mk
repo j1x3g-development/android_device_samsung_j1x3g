@@ -264,7 +264,6 @@ PRODUCT_PACKAGES += \
     camera.sc8830 \
     power.sc8830 \
     libcamoem \
-    lights.sc8830 \
     sprd_gsp.sc8830 \
     libGLES_android \
     libion \
@@ -317,6 +316,10 @@ PRODUCT_COPY_FILES += \
     vendor/sprd/proprietaries/scx35/lib/egl/libGLES_mali.so:system/lib/egl/libGLES_mali.so \
     vendor/sprd/proprietaries/scx35/lib/hw/gralloc.sc8830.so:system/lib/hw/gralloc.sc8830.so \
     vendor/sprd/proprietaries/scx35/lib/hw/hwcomposer.sc8830.so:system/lib/hw/hwcomposer.sc8830.so
+
+# Lights: stock J120H (scx35) lights HAL
+PRODUCT_COPY_FILES += \
+    vendor/sprd/proprietaries/scx35/lib/hw/lights.sc8830.so:system/lib/hw/lights.sc8830.so
 
 # RIL
 PRODUCT_COPY_FILES += \

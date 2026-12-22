@@ -261,7 +261,6 @@ PRODUCT_PACKAGES += \
 
 PRODUCT_PACKAGES += \
     batterysrv \
-    camera.sc8830 \
     power.sc8830 \
     libcamoem \
     sprd_gsp.sc8830 \

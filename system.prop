@@ -1,6 +1,3 @@
-#
-# system.prop for j1x3g (SM-J120H)
-#
 
 ro.lcd_min_brightness=0
 ro.lcd_brightness=162
@@ -32,6 +29,7 @@ ro.product.partitionpath=/dev/block/platform/sdio_emmc/by-name/
 
 # Default ecclist
 ro.ril.ecclist=112,911,#911,*911
+
 persist.modem.w.enable=1
 persist.modem.w.nvp=w
 ro.modem.w.dev=/proc/cpw/

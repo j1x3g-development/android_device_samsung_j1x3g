@@ -2,18 +2,15 @@
 bin/at_distributor
 bin/mfgloader
 #bin/gpsd
-bin/sprdSleepLog
 #bin/modem_control
 bin/modemd
 #bin/download
 bin/bih_config.sh
-bin/bootchecker
 bin/ext_symlink.sh
 bin/ext_data.sh
 bin/ext_kill.sh
 bin/inputfreq.sh
 bin/recoveryfreq.sh
-bin/IPSecService
 bin/ddexe
 bin/connfwexe
 bin/wlandutservice
@@ -39,19 +36,15 @@ bin/smdexe
 bin/macloader
 
 # etc
-etc/plmn_delta.bin
 etc/plmn_se13.bin
 etc/connectivity_calibration.ini
 etc/connectivity_configure.ini
 etc/feature_default.xml
 etc/floating_feature.xml
 #etc/gps.xml
-etc/nwk_info.xml
 etc/purenandpackages_pref.txt
 etc/purenandpackages.txt
 etc/spn-conf.xml
-etc/thermalSensorsConfig.xml
-etc/.omxregister
 etc/somxreg.conf
 
 # Firmware
@@ -232,7 +225,5 @@ lib/libengmode.so
 #vendor/lib/mediadrm/libwvdrmengine.so
 
 # vendor
-vendor/firmware/vbc_eq
 vendor/media/LMspeed_508.emd
 vendor/media/PFFprec_600.emd
-

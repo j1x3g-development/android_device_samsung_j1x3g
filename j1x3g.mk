@@ -265,10 +265,8 @@ PRODUCT_PACKAGES += \
     power.sc8830 \
     libcamoem \
     lights.sc8830 \
-    hwcomposer.sc8830 \
     sprd_gsp.sc8830 \
     libGLES_android \
-    gralloc.sc8830 \
     libion \
     libmemoryheapion \
     libefuse \
@@ -308,12 +306,17 @@ PRODUCT_PACKAGES += \
     libbt-vendor \
     librilutils \
     libbm \
-    libGLES_mali.so \
     libsecnativefeature \
     libsecril-client \
     libreference-ril \
     rild \
     libril
+
+# Graphics: stock J120H (scx35) blobs match the built-in Mali r4p0 kernel driver (API 600)
+PRODUCT_COPY_FILES += \
+    vendor/sprd/proprietaries/scx35/lib/egl/libGLES_mali.so:system/lib/egl/libGLES_mali.so \
+    vendor/sprd/proprietaries/scx35/lib/hw/gralloc.sc8830.so:system/lib/hw/gralloc.sc8830.so \
+    vendor/sprd/proprietaries/scx35/lib/hw/hwcomposer.sc8830.so:system/lib/hw/hwcomposer.sc8830.so
 
 # RIL
 PRODUCT_COPY_FILES += \

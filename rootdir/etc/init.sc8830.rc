@@ -61,7 +61,6 @@ on fs
 on post-fs
     chown system system /productinfo
     chmod 0771 /productinfo
-    insmod /lib/modules/mali.ko
     insmod /lib/modules/trout_fm.ko
 
 on post-fs-data

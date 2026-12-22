@@ -1,0 +1,10 @@
+diff --git a/Android.mk b/Android.mk
+--- a/Android.mk
++++ b/Android.mk
+@@ -302,3 +302,6 @@
+ cmplat.docs.src_files :=
+ cmplat.docs.java_libraries :=
+ intermediates.COMMON :=
++
++$(call intermediates-dir-for,JAVA_LIBRARIES,org.cyanogenmod.platform.internal,,COMMON)/classes-full-debug.jar: $(call intermediates-dir-for,APPS,org.cyanogenmod.platform-res,,COMMON)/src/R.stamp
++$(call intermediates-dir-for,JAVA_LIBRARIES,org.cyanogenmod.platform.sdk,,COMMON)/classes-full-debug.jar: $(call intermediates-dir-for,APPS,org.cyanogenmod.platform-res,,COMMON)/src/R.stamp

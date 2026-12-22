@@ -89,7 +89,6 @@
 /dev/slog_gnss           u:object_r:slog_device:s0
 /dev/cgxdrv          u:object_r:gps_device:s0
 /dev/ttyV0           u:object_r:gps_device:s0
-/dev/spipe_lte9      u:object_r:modemdriver_vpad_device:s0
 
 #############################
 # System files

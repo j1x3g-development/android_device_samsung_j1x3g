@@ -12,7 +12,7 @@ ro.sf.lcd_width=54
 ro.sf.lcd_height=96
 ro.opengles.version=131072
 ro.product.hardware=J1X3G_V1.0.0
-ro.product.modem.mode=GSM,EDGE,TD-SCDMA,WCDMA
+ro.product.modem.mode=GSM,EDGE,WCDMA
 ro.sf.hwrotation=0
 
 debug.hwui.render_dirty_regions=false
@@ -32,6 +32,9 @@ ro.ril.ecclist=112,911,#911,*911
 
 persist.modem.w.enable=1
 persist.modem.w.nvp=w
+persist.modem.t.enable=0
+persist.modem.tl.enable=0
+persist.modem.l.enable=0
 ro.modem.w.dev=/proc/cpw/
 ro.modem.w.tty=/dev/stty_w
 ro.modem.w.eth=rmnet
@@ -54,7 +57,7 @@ ro.config.ksm.support=true
 
 #zram config
 ro.config.zram.support=true
-ro.board_ram_size=high
+ro.board_ram_size=low
 # SPRD: add low cost low memory @{
 ro.config.low_ram=true
 # @}
@@ -78,7 +81,7 @@ persist.sys.thermal.enable=1
 persist.sys.sprd.modemreset=1
 persist.sys.sprd.wcnreset=1
 persist.sys.engpc.disable=0
-persist.service.agps.network=4g
+persist.service.agps.network=3g
 persist.sys.bsservice.enable=1
 persist.sys.apr.intervaltime=1
 persist.sys.apr.testgroup=CSLAB

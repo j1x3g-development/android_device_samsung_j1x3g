@@ -3,6 +3,7 @@ bin/at_distributor
 bin/mfgloader
 #bin/gpsd
 #bin/modem_control
+#bin/phoneserver
 bin/modemd
 #bin/download
 bin/bih_config.sh
@@ -65,6 +66,7 @@ lib/hw/sensors.sc8830.so
 #lib/hw/lights.sc8830.so
 #lib/hw/audio.primary.sc8830.so
 #lib/hw/audio_policy.sc8830.so
+#lib/hw/fm.sc8830.so
 
 # lib
 lib/lib_Samsung_SB_AM_for_ICS_v03008.so

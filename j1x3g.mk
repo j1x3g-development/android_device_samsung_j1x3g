@@ -323,6 +323,14 @@ PRODUCT_COPY_FILES += \
     vendor/sprd/proprietaries/scx35/lib/hw/audio_policy.sc8830.so:system/lib/hw/audio_policy.sc8830.so \
     vendor/sprd/proprietaries/scx35/lib/hw/sprd_gsp.sc8830.so:system/lib/hw/sprd_gsp.sc8830.so
 
+# Phoneserver: stock J120H (scx35) blob
+PRODUCT_COPY_FILES += \
+    vendor/sprd/proprietaries/scx35/bin/phoneserver:system/bin/phoneserver
+
+# FM: stock J120H (scx35) blob
+PRODUCT_COPY_FILES += \
+    vendor/sprd/proprietaries/scx35/lib/hw/fm.sc8830.so:system/lib/hw/fm.sc8830.so
+
 # RIL
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/ril/vendor/libsec-ril.so:system/lib/libsec-ril.so \

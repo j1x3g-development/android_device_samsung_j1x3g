@@ -55,7 +55,7 @@ etc/firmware/sc2331_fw.bin
 #lib/egl/libGLES_mali.so
 
 # hw
-#lib/hw/camera.sc8830.so
+lib/hw/camera.sc8830.so
 #lib/hw/power.sc8830.so
 lib/hw/sensors.sc8830.so
 #lib/hw/gps.default.so
@@ -168,8 +168,8 @@ lib/libaccauthentication_jni.so
 #lib/libAF.so
 #lib/libaf_running.so
 #lib/libaf_tune.so
-#lib/libAl_Awb.so
-#lib/libAl_Awb_Sp.so
+lib/libAl_Awb.so
+lib/libAl_Awb_Sp.so
 lib/libboost.so
 
 #lib/libbt-codec_aptx.so
@@ -179,7 +179,7 @@ lib/libboost.so
 #lib/libbt-iopdb_mod.so
 
 #lib/libatchannel.so
-#lib/libae.so
+lib/libae.so
 #lib/libawb.so
 #lib/libbt-vendor.so
 #lib/libstagefrighthw.so

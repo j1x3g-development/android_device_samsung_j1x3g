@@ -263,7 +263,6 @@ PRODUCT_PACKAGES += \
     batterysrv \
     power.sc8830 \
     libcamoem \
-    sprd_gsp.sc8830 \
     libGLES_android \
     libion \
     libmemoryheapion \
@@ -274,7 +273,6 @@ PRODUCT_PACKAGES += \
     libvbeffect \
     audio.primary.sc8830 \
     libatchannel \
-    audio_policy.sc8830 \
     libaudioresampler \
     liboemcrypto \
     modem_control \
@@ -319,6 +317,11 @@ PRODUCT_COPY_FILES += \
 # Lights: stock J120H (scx35) lights HAL
 PRODUCT_COPY_FILES += \
     vendor/sprd/proprietaries/scx35/lib/hw/lights.sc8830.so:system/lib/hw/lights.sc8830.so
+
+# Audio policy and GSP: stock J120H (scx35) blobs
+PRODUCT_COPY_FILES += \
+    vendor/sprd/proprietaries/scx35/lib/hw/audio_policy.sc8830.so:system/lib/hw/audio_policy.sc8830.so \
+    vendor/sprd/proprietaries/scx35/lib/hw/sprd_gsp.sc8830.so:system/lib/hw/sprd_gsp.sc8830.so
 
 # RIL
 PRODUCT_COPY_FILES += \

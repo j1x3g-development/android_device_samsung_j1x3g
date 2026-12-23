@@ -225,11 +225,12 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     Snap
 
+# TODO: fix fm radio
 #FM
-PRODUCT_PACKAGES += \
-    FMRadio \
-    libfmjni \
-    libfmcust
+#PRODUCT_PACKAGES += \
+#    FMRadio \
+#    libfmjni \
+#    libfmcust
 
 PRODUCT_PACKAGES += \
     charger_res_images

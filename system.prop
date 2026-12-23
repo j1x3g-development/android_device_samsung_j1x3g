@@ -57,9 +57,9 @@ ro.config.ksm.support=true
 
 #zram config
 ro.config.zram.support=true
-ro.board_ram_size=low
+ro.board_ram_size=high
 # SPRD: add low cost low memory @{
-ro.config.low_ram=true
+ro.config.low_ram=false
 # @}
 
 persist.sys.storage_preload=1

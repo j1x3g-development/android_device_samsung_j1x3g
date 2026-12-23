@@ -323,6 +323,18 @@ PRODUCT_COPY_FILES += \
     vendor/sprd/proprietaries/scx35/lib/hw/audio_policy.sc8830.so:system/lib/hw/audio_policy.sc8830.so \
     vendor/sprd/proprietaries/scx35/lib/hw/sprd_gsp.sc8830.so:system/lib/hw/sprd_gsp.sc8830.so
 
+# Camera: SPRD ISP 2.0 algorithm libs (dependencies of stock camera.sc8830.so)
+PRODUCT_COPY_FILES += \
+    vendor/sprd/modules/libcamera/isp2.0/sft_af/lib/libAF.so:system/lib/libAF.so \
+    vendor/sprd/modules/libcamera/isp2.0/sft_af/lib/libaf_tune.so:system/lib/libaf_tune.so \
+    vendor/sprd/modules/libcamera/isp2.0/sft_af/lib/libsft_af_ctrl.so:system/lib/libsft_af_ctrl.so \
+    vendor/sprd/modules/libcamera/isp2.0/third_lib/alc_af/lib/libaf_running.so:system/lib/libaf_running.so \
+    vendor/sprd/modules/libcamera/libs/isp2.0/lib/libawb.so:system/lib/libawb.so \
+    vendor/sprd/modules/libcamera/libs/isp2.0/lib/libcalibration.so:system/lib/libcalibration.so \
+    vendor/sprd/modules/libcamera/libs/isp2.0/lib/libdeflicker.so:system/lib/libdeflicker.so \
+    vendor/sprd/modules/libcamera/libs/isp2.0/lib/liblsc.so:system/lib/liblsc.so \
+    vendor/sprd/modules/libcamera/libs/isp2.0/lib/libspaf.so:system/lib/libspaf.so
+
 # Phoneserver: stock J120H (scx35) blob
 PRODUCT_COPY_FILES += \
     vendor/sprd/proprietaries/scx35/bin/phoneserver:system/bin/phoneserver

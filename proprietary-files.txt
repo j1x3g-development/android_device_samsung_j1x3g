@@ -73,6 +73,7 @@ lib/lib_Samsung_SB_AM_for_ICS_v03008.so
 lib/libfactoryutil.so
 lib/libatparser.so
 lib/libcordon.so
+lib/libmemoryheapion.so
 lib/libomission_avoidance.so
 #lib/libsec-ril.so
 #lib/libsec-ril-dsds.so

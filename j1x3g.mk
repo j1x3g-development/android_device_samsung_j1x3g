@@ -265,7 +265,6 @@ PRODUCT_PACKAGES += \
     libcamoem \
     libGLES_android \
     libion \
-    libmemoryheapion \
     libefuse \
     libdumpdata \
     libnvexchange \
@@ -308,7 +307,7 @@ PRODUCT_PACKAGES += \
     rild \
     libril
 
-# Graphics: stock J120H (scx35) blobs match the built-in Mali r4p0 kernel driver (API 600)
+# Graphics: stock J120H (scx35) r5p0-01rel0 userspace blobs for the built-in Mali r4p0 kernel driver (API 600)
 PRODUCT_COPY_FILES += \
     vendor/sprd/proprietaries/scx35/lib/egl/libGLES_mali.so:system/lib/egl/libGLES_mali.so \
     vendor/sprd/proprietaries/scx35/lib/hw/gralloc.sc8830.so:system/lib/hw/gralloc.sc8830.so \

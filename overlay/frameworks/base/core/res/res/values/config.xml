@@ -350,4 +350,7 @@
 
     <!-- Flag indicating whether round icons should be parsed from the application manifest. -->
     <bool name="config_useRoundIcon">true</bool>
+
+    <!-- No button backlight on this device -->
+    <integer name="config_buttonBrightnessSettingDefault">0</integer>
 </resources>

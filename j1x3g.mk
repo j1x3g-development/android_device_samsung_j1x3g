@@ -236,7 +236,8 @@ PRODUCT_PACKAGES += \
     charger_res_images
 
 PRODUCT_PACKAGES += \
-    libgpsshim
+    libgpsshim \
+    libril_shim
 
 # Stagefright FFMPEG plugin
 PRODUCT_PACKAGES += \

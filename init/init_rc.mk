@@ -27,6 +27,7 @@ PRODUCT_PACKAGES += \
     prepare_param.rc \
     recoveryfreq.rc \
     refnotify.rc \
+    rild.rc \
     set_mac.rc \
     slog.rc \
     slogmodem.rc \

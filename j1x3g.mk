@@ -276,7 +276,6 @@ PRODUCT_PACKAGES += \
     libatchannel \
     libaudioresampler \
     liboemcrypto \
-    modem_control \
     cp_diskserver \
     phasecheckserver \
     radvd \
@@ -303,10 +302,6 @@ PRODUCT_PACKAGES += \
     libbt-vendor \
     librilutils \
     libbm \
-    libsecnativefeature \
-    libsecril-client \
-    libreference-ril \
-    rild \
     libril
 
 # Graphics: stock J120H (scx35) r5p0-01rel0 userspace blobs for the built-in Mali r4p0 kernel driver (API 600)
@@ -346,11 +341,21 @@ PRODUCT_COPY_FILES += \
 
 # RIL
 PRODUCT_COPY_FILES += \
+    $(LOCAL_PATH)/ril/vendor/rild:system/bin/rild \
+    $(LOCAL_PATH)/ril/vendor/modem_control:system/bin/modem_control \
+    $(LOCAL_PATH)/ril/vendor/libreference-ril_sp.so:system/lib/libreference-ril_sp.so \
+    $(LOCAL_PATH)/ril/vendor/libsecril-client.so:system/lib/libsecril-client.so \
+    $(LOCAL_PATH)/ril/vendor/libsecnativefeature.so:system/lib/libsecnativefeature.so
+
+# GPS wrapper dependencies (j3 GPS stack)
+PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/ril/vendor/libsec-ril.so:system/lib/libsec-ril.so \
     $(LOCAL_PATH)/ril/vendor/libsec-ril-dsds.so:system/lib/libsec-ril-dsds.so
 
 PRODUCT_PROPERTY_OVERRIDES += \
-    ro.telephony.ril_class=SlteRIL
+    ro.telephony.ril_class=SlteRIL \
+    ro.telephony.ril.config=setPrefNwTypeOnUnsolConnected \
+    ro.ril.telephony.mqanelements=6
 
 # Storage
 PRODUCT_PROPERTY_OVERRIDES += \
@@ -364,8 +369,6 @@ PRODUCT_PROPERTY_OVERRIDES += \
 ADDITIONAL_DEFAULT_PROPERTIES += \
     telephony.lteOnCdmaDevice=0 \
     persist.radio.apm_sim_not_pwdn=1 \
-    rild.libpath=/system/lib/libsec-ril.so \
-    rild.libpath2=/system/lib/libsec-ril-dsds.so \
     persist.security.ams.enforcing=3
 
 # We have enough storage space to hold precise GC data

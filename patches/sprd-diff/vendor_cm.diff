@@ -1,14 +1,7 @@
 diff --git a/config/common.mk b/config/common.mk
 --- a/config/common.mk
 +++ b/config/common.mk
-@@ -99,6 +99,5 @@ PRODUCT_PACKAGES += \
-     BluetoothExt \
-     CMAudioService \
-     CMParts \
--    Development \
-     Profiles \
-     WeatherManagerService
-@@ -107,6 +106,5 @@
+@@ -107,6 +107,5 @@
  PRODUCT_PACKAGES += \
      libemoji \
      LiveWallpapersPicker \
@@ -16,7 +9,7 @@ diff --git a/config/common.mk b/config/common.mk
 -    Terminal
 +    PhotoTable
  
-@@ -130,7 +128,3 @@
+@@ -130,7 +129,3 @@
      WeatherProvider
  
 -# Exchange support

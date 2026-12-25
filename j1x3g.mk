@@ -300,8 +300,7 @@ PRODUCT_PACKAGES += \
     hcidump \
     libbt-vendor \
     librilutils \
-    libbm \
-    libril
+    libbm
 
 # Graphics: stock J120H (scx35) r5p0-01rel0 userspace blobs for the built-in Mali r4p0 kernel driver (API 600)
 PRODUCT_COPY_FILES += \
@@ -342,6 +341,7 @@ PRODUCT_COPY_FILES += \
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/ril/vendor/rild:system/bin/rild \
     $(LOCAL_PATH)/ril/vendor/modem_control:system/bin/modem_control \
+    $(LOCAL_PATH)/ril/vendor/libril.so:system/lib/libril.so \
     $(LOCAL_PATH)/ril/vendor/libreference-ril_sp.so:system/lib/libreference-ril_sp.so \
     $(LOCAL_PATH)/ril/vendor/libsecril-client.so:system/lib/libsecril-client.so \
     $(LOCAL_PATH)/ril/vendor/libsecnativefeature.so:system/lib/libsecnativefeature.so

@@ -2,3 +2,4 @@ service BCS-daemon /system/bin/connfwexe
     class main
     user root
     group system radio inet net_raw
+    setenv LD_SHIM_LIBS /system/lib/libril.so|libril_shim.so

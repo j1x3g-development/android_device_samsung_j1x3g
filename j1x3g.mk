@@ -225,7 +225,6 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     Snap
 
-# TODO: fix fm radio
 #FM
 #PRODUCT_PACKAGES += \
 #    FMRadio \
@@ -236,7 +235,7 @@ PRODUCT_PACKAGES += \
     charger_res_images
 
 PRODUCT_PACKAGES += \
-    libgpsshim \
+    libgps_shim \
     libril_shim
 
 # Stagefright FFMPEG plugin

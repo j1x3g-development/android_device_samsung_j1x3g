@@ -18,17 +18,17 @@
 LOCAL_PATH := $(call my-dir)
 
 include $(CLEAR_VARS)
-LOCAL_SRC_FILES := libgpsshim.c
-LOCAL_SHARED_LIBRARIES := libgui libbinder libutils
-LOCAL_MODULE := libgpsshim
+LOCAL_SRC_FILES := libril_shim.cpp
+LOCAL_SHARED_LIBRARIES := libbinder
+LOCAL_MODULE := libril_shim
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := SHARED_LIBRARIES
 include $(BUILD_SHARED_LIBRARY)
 
 include $(CLEAR_VARS)
-LOCAL_SRC_FILES := libril_shim.cpp
-LOCAL_SHARED_LIBRARIES := libbinder
-LOCAL_MODULE := libril_shim
+LOCAL_SRC_FILES := libgps_shim.cpp
+LOCAL_SHARED_LIBRARIES := libgui libbinder libssl
+LOCAL_MODULE := libgps_shim
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := SHARED_LIBRARIES
 include $(BUILD_SHARED_LIBRARY)

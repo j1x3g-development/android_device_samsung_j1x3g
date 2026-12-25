@@ -347,7 +347,7 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/ril/vendor/libsecnativefeature.so:system/lib/libsecnativefeature.so
 
 PRODUCT_PROPERTY_OVERRIDES += \
-    ro.telephony.ril_class=SlteRIL \
+    ro.telephony.ril_class=SC7730SERIL \
     ro.telephony.ril.config=setPrefNwTypeOnUnsolConnected \
     ro.ril.telephony.mqanelements=6
 

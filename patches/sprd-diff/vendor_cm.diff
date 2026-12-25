@@ -9,7 +9,12 @@ diff --git a/config/common.mk b/config/common.mk
 -    Terminal
 +    PhotoTable
  
-@@ -130,7 +129,3 @@
+@@ -125,12 +124,7 @@
+     Jelly \
+     LockClock \
+     Trebuchet \
+-    Updater \
+     WallpaperPicker \
      WeatherProvider
  
 -# Exchange support

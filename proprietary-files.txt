@@ -75,8 +75,6 @@ lib/libatparser.so
 lib/libcordon.so
 lib/libmemoryheapion.so
 lib/libomission_avoidance.so
-#lib/libsec-ril.so
-#lib/libsec-ril-dsds.so
 #lib/libsecnativefeature.so
 #lib/libsecril-client.so
 
@@ -166,7 +164,6 @@ lib/libshdace.so
 lib/libsimageis_jni.so
 
 #lib/libstagefrighthw_cm.so
-#lib/libwrappergps.so
 lib/libaccauthentication_jni.so
 #lib/libAF.so
 #lib/libaf_running.so

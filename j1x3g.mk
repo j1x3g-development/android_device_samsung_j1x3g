@@ -346,11 +346,6 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/ril/vendor/libsecril-client.so:system/lib/libsecril-client.so \
     $(LOCAL_PATH)/ril/vendor/libsecnativefeature.so:system/lib/libsecnativefeature.so
 
-# GPS wrapper dependencies
-PRODUCT_COPY_FILES += \
-    $(LOCAL_PATH)/ril/vendor/libsec-ril.so:system/lib/libsec-ril.so \
-    $(LOCAL_PATH)/ril/vendor/libsec-ril-dsds.so:system/lib/libsec-ril-dsds.so
-
 PRODUCT_PROPERTY_OVERRIDES += \
     ro.telephony.ril_class=SlteRIL \
     ro.telephony.ril.config=setPrefNwTypeOnUnsolConnected \

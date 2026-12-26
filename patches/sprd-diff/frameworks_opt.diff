@@ -53,3 +53,30 @@ index d9366e7..47d3e56 100644
              mConnected = false;
              return true;
          }
+
+diff --git a/telephony/src/java/com/android/internal/telephony/ServiceStateTracker.java b/telephony/src/java/com/android/internal/telephony/ServiceStateTracker.java
+--- a/telephony/src/java/com/android/internal/telephony/ServiceStateTracker.java
++++ b/telephony/src/java/com/android/internal/telephony/ServiceStateTracker.java
+@@ -3486,7 +3486,21 @@
+                     " iso-cc='" + isoCountryCode +
+                     "' iso-cc-idx=" + Arrays.binarySearch(GMT_COUNTRY_CODES, isoCountryCode));
+         }
+-        if ("".equals(isoCountryCode) && mNeedFixZoneAfterNitz) {
++        // Samsung/Spreadtrum RIL exposes a network time zone ID in
++        // ril.timezoneID. Use it when NITZ did not provide a time zone offset.
++        if (mZoneOffset == 0 && !mZoneDst) {
++            String rilZoneName = SystemProperties.get("ril.timezoneID");
++            if (!TextUtils.isEmpty(rilZoneName)) {
++                TimeZone rilZone = TimeZone.getTimeZone(rilZoneName);
++                if (rilZoneName.equals(rilZone.getID())) {
++                    zone = rilZone;
++                    if (DBG) log("fixTimeZone: using RIL TimeZone " + zone.getID());
++                }
++            }
++        }
++        if (zone != null) {
++            // Time zone already resolved from ril.timezoneID above.
++        } else if ("".equals(isoCountryCode) && mNeedFixZoneAfterNitz) {
+             // Country code not found.  This is likely a test network.
+             // Get a TimeZone based only on the NITZ parameters (best guess).
+             zone = getNitzTimeZone(mZoneOffset, mZoneDst, mZoneTime);

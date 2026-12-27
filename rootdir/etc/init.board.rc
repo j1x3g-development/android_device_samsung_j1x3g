@@ -1,6 +1,7 @@
 import /init.wifi.rc
 
 on init
+    export LD_SHIM_LIBS /system/lib/hw/hwcomposer.sc8830.so|libhwc_shim.so
 
     # SEC_SELINUX
     # for audit message

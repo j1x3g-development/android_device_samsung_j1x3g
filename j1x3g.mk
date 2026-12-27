@@ -236,7 +236,8 @@ PRODUCT_PACKAGES += \
 
 PRODUCT_PACKAGES += \
     libgps_shim \
-    libril_shim
+    libril_shim \
+    libhwc_shim
 
 # Stagefright FFMPEG plugin
 PRODUCT_PACKAGES += \

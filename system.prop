@@ -12,7 +12,7 @@ ro.sf.lcd_width=54
 ro.sf.lcd_height=96
 ro.opengles.version=131072
 ro.product.hardware=J1X3G_V1.0.0
-ro.product.modem.mode=GSM,EDGE,TD-SCDMA,WCDMA
+ro.product.modem.mode=GSM,EDGE,WCDMA
 ro.sf.hwrotation=0
 
 debug.hwui.render_dirty_regions=false
@@ -35,6 +35,7 @@ persist.modem.w.nvp=w
 persist.modem.t.enable=0
 persist.modem.tl.enable=0
 persist.modem.l.enable=0
+persist.modem.lf.enable=0
 ro.modem.w.dev=/proc/cpw/
 ro.modem.w.tty=/dev/stty_w
 ro.modem.w.eth=rmnet

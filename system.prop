@@ -66,7 +66,6 @@ persist.sys.storage_preload=1
 
 qemu.hw.mainkeys=1
 persist.ini.connectivity.prodnv=0
-ro.kernel.qemu=0
 
 # SAMP_SPCM
 sys.config.samp_spcm_enable=true

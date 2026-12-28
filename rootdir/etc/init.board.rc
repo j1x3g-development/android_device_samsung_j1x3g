@@ -165,6 +165,7 @@ on boot
     chown system system /sys/class/sec/sec_touchkey/touchkey_raw_recent
     chown system system /sys/class/sec/sec_touchkey/touchkey_raw_back
     chown system system /sys/class/sec/sec_touchkey/touchkey_firm_update
+    chown system system /sys/class/sec/sec_touchkey/brightness
 
 # Symlink telephony.db and preferred-apn.xml
     mkdir /data/data/com.android.providers.telephony 0700 radio radio

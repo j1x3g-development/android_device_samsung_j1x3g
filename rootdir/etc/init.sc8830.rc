@@ -61,7 +61,6 @@ on fs
 on post-fs
     chown system system /productinfo
     chmod 0771 /productinfo
-    insmod /lib/modules/trout_fm.ko
 
 on post-fs-data
     copy /system/etc/bluetooth/bt_stack.conf /data/misc/bluedroid/bt_stack.conf

@@ -102,6 +102,7 @@ TARGET_NO_SENSOR_PERMISSION_CHECK := true
 # camera configs
 USE_CAMERA_STUB := true
 BOARD_USE_SPRD_COLORFORMAT := true
+BOARD_USE_CAMCORDER_GRALLOC_SOURCE := true
 #back camera rotation capture
 TARGET_BOARD_BACK_CAMERA_ROTATION := false
 #front camera rotation capture

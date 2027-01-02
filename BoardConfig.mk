@@ -61,7 +61,9 @@ TARGET_USERIMAGES_USE_EXT4 := true
 TARGET_USERIMAGES_USE_F2FS := true
 
 # CMHW
-BOARD_HARDWARE_CLASS := hardware/samsung/cmhw/
+BOARD_HARDWARE_CLASS := \
+    hardware/samsung/cmhw \
+    $(PLATFORM_PATH)/cmhw
 
 # Bionic
 TARGET_NEEDS_PLATFORM_TEXT_RELOCATIONS := true
